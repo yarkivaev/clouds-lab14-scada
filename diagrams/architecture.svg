@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1230" viewBox="0 0 1800 1230">
+<title>SCADA   /   От станка до облачного кабинета</title>
+<marker id="a235c9a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 0 10Z" fill="#235c9a"/></marker>
+<marker id="a087660" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 0 10Z" fill="#087660"/></marker>
+<marker id="a586981" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 0 10Z" fill="#586981"/></marker>
+<marker id="a955818" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 0 10Z" fill="#955818"/></marker>
+<rect x="0" y="0" width="1800" height="1230" rx="12" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="50" fill="#142e45" font-size="33" font-weight="700" text-anchor="start">SCADA   /   От станка до облачного кабинета</text>
+<text x="1765" y="47" fill="#586981" font-size="17" font-weight="400" text-anchor="end">Ярослав Киваев   /   Практическая работа № 14</text>
+<rect x="30" y="86" width="492" height="966" rx="12" fill="#edf8f4" stroke="#95bdae" stroke-width="1.5"/>
+<text x="50" y="122" fill="#087660" font-size="24" font-weight="700" text-anchor="start">Промышленная площадка</text>
+<text x="50" y="151" fill="#586981" font-size="17" font-weight="400" text-anchor="start">10.20.0.0/16   ·   автономная работа</text>
+<g id="architecture-50-182">
+<rect x="50" y="182" width="212" height="76" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="51" y="185" width="5" height="70" rx="2" fill="#087660" stroke="none" stroke-width="1.5"/>
+<text x="68" y="211" fill="#087660" font-size="20" font-weight="700" text-anchor="start">Контроллеры</text>
+<text x="68" y="237" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">1 200 станков</text>
+</g>
+<g id="architecture-286-182">
+<rect x="286" y="182" width="216" height="76" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="287" y="185" width="5" height="70" rx="2" fill="#235c9a" stroke="none" stroke-width="1.5"/>
+<text x="304" y="211" fill="#235c9a" font-size="20" font-weight="700" text-anchor="start">Диспетчер</text>
+<text x="304" y="237" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Локальный экран</text>
+</g>
+<path d="M156 258 V320" fill="none" stroke="#087660" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a087660)"/>
+<text x="170" y="295" fill="#087660" font-size="15" font-weight="400" text-anchor="start">OPC UA</text>
+<path d="M394 258 V320" fill="none" stroke="#235c9a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a235c9a)"/>
+<text x="408" y="295" fill="#235c9a" font-size="15" font-weight="400" text-anchor="start">HTTPS</text>
+<g id="architecture-50-320">
+<rect x="50" y="320" width="212" height="86" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="51" y="323" width="5" height="80" rx="2" fill="#087660" stroke="none" stroke-width="1.5"/>
+<text x="68" y="349" fill="#087660" font-size="20" font-weight="700" text-anchor="start">Сборщик</text>
+<text x="68" y="375" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">9 600 показаний/с</text>
+</g>
+<g id="architecture-286-320">
+<rect x="286" y="320" width="216" height="86" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="287" y="323" width="5" height="80" rx="2" fill="#235c9a" stroke="none" stroke-width="1.5"/>
+<text x="304" y="349" fill="#235c9a" font-size="20" font-weight="700" text-anchor="start">Nginx × 2</text>
+<text x="304" y="375" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">VIP · TLS · least_conn</text>
+</g>
+<path d="M156 406 V467" fill="none" stroke="#087660" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a087660)"/>
+<text x="170" y="443" fill="#087660" font-size="15" font-weight="400" text-anchor="start">1 200 пакетов/с</text>
+<path d="M394 406 V467" fill="none" stroke="#235c9a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a235c9a)"/>
+<text x="408" y="443" fill="#235c9a" font-size="15" font-weight="400" text-anchor="start">HTTPS</text>
+<g id="architecture-50-467">
+<rect x="50" y="467" width="212" height="117" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="51" y="470" width="5" height="111" rx="2" fill="#087660" stroke="none" stroke-width="1.5"/>
+<text x="68" y="496" fill="#087660" font-size="20" font-weight="700" text-anchor="start">Обработчики</text>
+<text x="68" y="522" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Две очереди для</text>
+<text x="68" y="544" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">записи измерений</text>
+<text x="68" y="566" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">и расчёта тревог</text>
+</g>
+<g id="architecture-286-467">
+<rect x="286" y="467" width="216" height="117" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="287" y="470" width="5" height="111" rx="2" fill="#235c9a" stroke="none" stroke-width="1.5"/>
+<text x="304" y="496" fill="#235c9a" font-size="20" font-weight="700" text-anchor="start">SCADA API</text>
+<text x="304" y="522" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Журнал и графики</text>
+<text x="304" y="544" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Квитирование</text>
+<text x="304" y="566" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Доставка событий</text>
+</g>
+<path d="M156 584 V648" fill="none" stroke="#087660" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a087660)"/>
+<text x="170" y="622" fill="#087660" font-size="15" font-weight="400" text-anchor="start">Запись</text>
+<path d="M394 584 V648" fill="none" stroke="#235c9a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a235c9a)"/>
+<text x="405" y="622" fill="#235c9a" font-size="15" font-weight="400" text-anchor="start">SQL / TLS</text>
+<rect x="50" y="648" width="452" height="157" rx="12" fill="white" stroke="#a3c8bc" stroke-width="1.5"/>
+<text x="68" y="677" fill="#087660" font-size="20" font-weight="700" text-anchor="start">Хранилища площадки</text>
+<text x="68" y="706" fill="#142e45" font-size="17" font-weight="400" text-anchor="start">TSDB × 2   ·   полная история измерений</text>
+<text x="68" y="736" fill="#142e45" font-size="17" font-weight="400" text-anchor="start">PostgreSQL   ·   две пары по 600 станков</text>
+<text x="68" y="766" fill="#142e45" font-size="17" font-weight="400" text-anchor="start">Тревоги, квитирования и очередь событий</text>
+<text x="68" y="790" fill="#586981" font-size="15" font-weight="400" text-anchor="start">Квитирование и событие фиксируются вместе</text>
+<path d="M250 805 V878" fill="none" stroke="#087660" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a087660)"/>
+<text x="264" y="848" fill="#087660" font-size="15" font-weight="400" text-anchor="start">Показания и события · SQL/TLS</text>
+<g id="architecture-50-878">
+<rect x="50" y="878" width="420" height="107" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="51" y="881" width="5" height="101" rx="2" fill="#087660" stroke="none" stroke-width="1.5"/>
+<text x="68" y="907" fill="#087660" font-size="20" font-weight="700" text-anchor="start">Экспортёр площадки</text>
+<text x="68" y="933" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Дисковый буфер и повторная отправка</text>
+<text x="68" y="955" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">при восстановлении связи с облаком</text>
+</g>
+<path d="M502 530 H512 V1030 H266 V1090" fill="none" stroke="#586981" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a586981)"/>
+<text x="283" y="1021" fill="#586981" font-size="15" font-weight="600" text-anchor="middle">HTTPS · регистрация по event_id</text>
+<g id="architecture-50-1090">
+<rect x="50" y="1090" width="452" height="90" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="51" y="1093" width="5" height="84" rx="2" fill="#586981" stroke="none" stroke-width="1.5"/>
+<text x="68" y="1119" fill="#586981" font-size="20" font-weight="700" text-anchor="start">Внешний реестр инцидентов</text>
+<text x="68" y="1145" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Возвращает номер инцидента</text>
+</g>
+<path id="yandex-cloud" d="M580 72 H968 Q982 72 982 86 V186 Q982 200 996 200 H1768 Q1782 200 1782 214 V1192 Q1782 1206 1768 1206 H580 Q566 1206 566 1192 V86 Q566 72 580 72Z" fill="#fff9ee" stroke="#ce9f50" stroke-width="2"/>
+<text x="606" y="103" fill="#955818" font-size="24" font-weight="700">Yandex Cloud</text>
+<g id="cloud-dns" transform="translate(0 30)">
+<rect x="606" y="86" width="353" height="97" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="607" y="89" width="5" height="91" rx="2" fill="#955818" stroke="none" stroke-width="1.5"/>
+<text x="624" y="115" fill="#955818" font-size="20" font-weight="700" text-anchor="start">Yandex Cloud DNS</text>
+<text x="624" y="141" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">portal и ingest · A-записи</text>
+<text x="624" y="163" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Статический IPv4 балансировщика</text>
+</g>
+<g id="architecture-1082-86">
+<rect x="1082" y="86" width="300" height="97" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="1083" y="89" width="5" height="91" rx="2" fill="#586981" stroke="none" stroke-width="1.5"/>
+<text x="1100" y="115" fill="#586981" font-size="20" font-weight="700" text-anchor="start">Удалённый пользователь</text>
+<text x="1100" y="141" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Инженер или руководитель</text>
+<text x="1100" y="163" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Браузер</text>
+</g>
+<g id="architecture-1502-86">
+<rect x="1502" y="86" width="263" height="97" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="1503" y="89" width="5" height="91" rx="2" fill="#586981" stroke="none" stroke-width="1.5"/>
+<text x="1520" y="115" fill="#586981" font-size="20" font-weight="700" text-anchor="start">Корпоративный IdP</text>
+<text x="1520" y="141" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Вход сотрудника</text>
+<text x="1520" y="163" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Выдача токена</text>
+</g>
+<path d="M1082 139 H959" fill="none" stroke="#586981" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a586981)"/>
+<text x="1021" y="127" fill="#586981" font-size="15" font-weight="600" text-anchor="middle">DNS</text>
+<path d="M1382 139 H1502" fill="none" stroke="#586981" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a586981)"/>
+<text x="1442" y="127" fill="#586981" font-size="15" font-weight="600" text-anchor="middle">OIDC</text>
+<rect x="580" y="238" width="1186" height="814" rx="12" fill="#f1f6fc" stroke="#95b3d4" stroke-width="1.5"/>
+<text x="603" y="273" fill="#235c9a" font-size="24" font-weight="700" text-anchor="start">Virtual Private Cloud · scada</text>
+<text x="1743" y="272" fill="#586981" font-size="18" font-weight="400" text-anchor="end">10.60.0.0/16   ·   ru-central1-a / b / d</text>
+<path d="M1232 183 V307" fill="none" stroke="#235c9a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a235c9a)"/>
+<text x="1246" y="218" fill="#235c9a" font-size="16" font-weight="400" text-anchor="start">HTTPS 443</text>
+<g id="architecture-606-307">
+<rect x="606" y="307" width="1134" height="94" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="607" y="310" width="5" height="88" rx="2" fill="#955818" stroke="none" stroke-width="1.5"/>
+<text x="624" y="336" fill="#955818" font-size="20" font-weight="700" text-anchor="start">Application Load Balancer</text>
+<text x="624" y="362" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Завершение TLS на балансировщике · сертификаты из Certificate Manager</text>
+<text x="624" y="384" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Smart Web Security · WAF     /     Публичные подсети .1 / .2 / .3</text>
+</g>
+<path d="M470 921 H505 Q512 905 519 921 H551 V354 H606" fill="none" stroke="#087660" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a087660)"/>
+<text transform="rotate(-90 541 755)" x="541" y="755" fill="#142e45" font-size="16" font-weight="600" text-anchor="start">HTTPS 443 · телеметрия и события</text>
+<path d="M551 354 V225 H777 V213" fill="none" stroke="#586981" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a586981)"/>
+<text x="530" y="216" fill="#586981" font-size="15" font-weight="400" text-anchor="start">DNS</text>
+<path d="M767 401 V473" fill="none" stroke="#087660" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a087660)"/>
+<text x="780" y="443" fill="#087660" font-size="16" font-weight="400" text-anchor="start">ingest · HTTPS</text>
+<path d="M1605 401 V473" fill="none" stroke="#235c9a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a235c9a)"/>
+<text x="1618" y="443" fill="#235c9a" font-size="16" font-weight="400" text-anchor="start">portal · HTTPS</text>
+<g id="architecture-606-473">
+<rect x="606" y="473" width="320" height="98" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="607" y="476" width="5" height="92" rx="2" fill="#087660" stroke="none" stroke-width="1.5"/>
+<text x="624" y="502" fill="#087660" font-size="20" font-weight="700" text-anchor="start">Ingest API</text>
+<text x="624" y="528" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Проверка токена площадки</text>
+<text x="624" y="550" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">HTTP 202 после acks=all</text>
+</g>
+<path d="M766 571 V641" fill="none" stroke="#087660" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a087660)"/>
+<text x="782" y="612" fill="#087660" font-size="15" font-weight="400" text-anchor="start">SASL_SSL 9091</text>
+<g id="architecture-606-641">
+<rect x="606" y="641" width="320" height="118" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="607" y="644" width="5" height="112" rx="2" fill="#955818" stroke="none" stroke-width="1.5"/>
+<text x="624" y="670" fill="#955818" font-size="20" font-weight="700" text-anchor="start">Managed Apache Kafka</text>
+<text x="624" y="696" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">3 брокера · RF 3 · min ISR 2</text>
+<text x="624" y="718" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">plant.events и telemetry.raw</text>
+<text x="624" y="740" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Ошибки обработки → DLQ</text>
+</g>
+<path d="M766 759 V814" fill="none" stroke="#087660" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a087660)"/>
+<text x="780" y="792" fill="#087660" font-size="15" font-weight="400" text-anchor="start">SASL_SSL 9091</text>
+<g id="architecture-606-814">
+<rect x="606" y="814" width="320" height="172" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="607" y="817" width="5" height="166" rx="2" fill="#087660" stroke="none" stroke-width="1.5"/>
+<text x="624" y="843" fill="#087660" font-size="20" font-weight="700" text-anchor="start">Потребители Kafka</text>
+<text x="624" y="869" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">projector</text>
+<text x="624" y="891" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Состояния и тревоги</text>
+</g>
+<text x="624" y="946" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">telemetry-writer</text>
+<text x="624" y="968" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Показания датчиков</text>
+<g id="architecture-1040-814">
+<rect x="1040" y="814" width="350" height="77" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="1041" y="817" width="5" height="71" rx="2" fill="#955818" stroke="none" stroke-width="1.5"/>
+<text x="1058" y="843" fill="#955818" font-size="20" font-weight="700" text-anchor="start">Managed PostgreSQL</text>
+<text x="1058" y="869" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">3 хоста · тревоги и состояния</text>
+</g>
+<g id="architecture-1040-912">
+<rect x="1040" y="912" width="350" height="74" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="1041" y="915" width="5" height="68" rx="2" fill="#955818" stroke="none" stroke-width="1.5"/>
+<text x="1058" y="941" fill="#955818" font-size="20" font-weight="700" text-anchor="start">Managed ClickHouse</text>
+<text x="1058" y="967" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">2 шарда × 2 реплики · вся история</text>
+</g>
+<path d="M926 852 H1040" fill="none" stroke="#087660" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a087660)"/>
+<text x="983" y="842" fill="#087660" font-size="15" font-weight="600" text-anchor="middle">Запись</text>
+<path d="M1470 852 H1390" fill="none" stroke="#235c9a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a235c9a)"/>
+<text x="1430" y="842" fill="#235c9a" font-size="15" font-weight="600" text-anchor="middle">Чтение</text>
+<path d="M926 950 H1040" fill="none" stroke="#087660" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a087660)"/>
+<text x="983" y="940" fill="#087660" font-size="15" font-weight="600" text-anchor="middle">Запись</text>
+<path d="M1470 950 H1390" fill="none" stroke="#235c9a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a235c9a)"/>
+<text x="1430" y="940" fill="#235c9a" font-size="15" font-weight="600" text-anchor="middle">Чтение</text>
+<g id="architecture-1470-473">
+<rect x="1470" y="473" width="270" height="98" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="1471" y="476" width="5" height="92" rx="2" fill="#235c9a" stroke="none" stroke-width="1.5"/>
+<text x="1488" y="502" fill="#235c9a" font-size="20" font-weight="700" text-anchor="start">Portal UI</text>
+<text x="1488" y="528" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Веб-сервер кабинета</text>
+<text x="1488" y="550" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Проксирует /api</text>
+</g>
+<path d="M1605 571 V814" fill="none" stroke="#235c9a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a235c9a)"/>
+<text x="1618" y="694" fill="#235c9a" font-size="16" font-weight="400" text-anchor="start">HTTPS</text>
+<g id="architecture-1470-814">
+<rect x="1470" y="814" width="270" height="172" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="1471" y="817" width="5" height="166" rx="2" fill="#235c9a" stroke="none" stroke-width="1.5"/>
+<text x="1488" y="843" fill="#235c9a" font-size="20" font-weight="700" text-anchor="start">Read API</text>
+<text x="1488" y="869" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Проверка прав</text>
+<text x="1488" y="891" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">по площадке</text>
+<text x="1488" y="913" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Состояния и журнал</text>
+<text x="1488" y="935" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Графики за период</text>
+<text x="1488" y="957" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Время синхронизации</text>
+</g>
+<rect x="970" y="473" width="460" height="286" rx="12" fill="#e3eef9" stroke="none" stroke-width="1.5"/>
+<text x="991" y="505" fill="#235c9a" font-size="20" font-weight="700" text-anchor="start">Размещение в трёх зонах</text>
+<text x="991" y="540" fill="#586981" font-size="17" font-weight="400" text-anchor="start">Managed Kubernetes · .11 / .12 / .13</text>
+<text x="991" y="567" fill="#586981" font-size="17" font-weight="400" text-anchor="start">UI, API и потребители Kafka</text>
+<text x="991" y="594" fill="#586981" font-size="17" font-weight="400" text-anchor="start">Gwin настраивает ALB по Ingress</text>
+<text x="991" y="621" fill="#586981" font-size="17" font-weight="400" text-anchor="start">Управляемые БД и Kafka · .21 / .22 / .23</text>
+<text x="991" y="648" fill="#586981" font-size="17" font-weight="400" text-anchor="start">PostgreSQL и Kafka в зонах a, b, d</text>
+<text x="991" y="675" fill="#586981" font-size="17" font-weight="400" text-anchor="start">Шарды ClickHouse в a/b и b/d</text>
+<text x="991" y="702" fill="#586981" font-size="17" font-weight="400" text-anchor="start">ClickHouse Keeper в a, b, d</text>
+<text x="991" y="729" fill="#586981" font-size="17" font-weight="400" text-anchor="start">Доступ только из разрешённых групп</text>
+<path d="M1215 986 V1090" fill="none" stroke="#087660" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a087660)"/>
+<text x="1230" y="1027" fill="#087660" font-size="16" font-weight="400" text-anchor="start">S3 / HTTPS · перенос по TTL через 30 суток</text>
+<g id="architecture-1040-1090">
+<rect x="1040" y="1090" width="700" height="90" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="1041" y="1093" width="5" height="84" rx="2" fill="#955818" stroke="none" stroke-width="1.5"/>
+<text x="1058" y="1119" fill="#955818" font-size="20" font-weight="700" text-anchor="start">Yandex Object Storage</text>
+<text x="1058" y="1145" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Холодные части таблиц ClickHouse и управляемые резервные копии</text>
+</g>
+<text x="604" y="1117" fill="#586981" font-size="17" font-weight="700" text-anchor="start">Подсети .N = 10.60.N.0/24</text>
+<text x="604" y="1145" fill="#586981" font-size="17" font-weight="400" text-anchor="start">PostgreSQL · SQL/TLS 6432</text>
+<text x="604" y="1173" fill="#586981" font-size="17" font-weight="400" text-anchor="start">ClickHouse · HTTPS 8443</text>
+</g></svg>

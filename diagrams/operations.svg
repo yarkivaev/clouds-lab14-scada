@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1030" viewBox="0 0 1800 1030">
+<title>SCADA   /   Развёртывание и эксплуатация</title>
+<marker id="a235c9a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 0 10Z" fill="#235c9a"/></marker>
+<marker id="a087660" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 0 10Z" fill="#087660"/></marker>
+<marker id="a586981" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 0 10Z" fill="#586981"/></marker>
+<marker id="a955818" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 0 10Z" fill="#955818"/></marker>
+<rect x="0" y="0" width="1800" height="1030" rx="12" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="50" fill="#142e45" font-size="33" font-weight="700" text-anchor="start">SCADA   /   Развёртывание и эксплуатация</text>
+<text x="1765" y="47" fill="#586981" font-size="17" font-weight="400" text-anchor="end">Ярослав Киваев   /   Практическая работа № 14</text>
+<rect x="30" y="88" width="1740" height="270" rx="12" fill="#eef5fc" stroke="none" stroke-width="1.5"/>
+<text x="54" y="127" fill="#235c9a" font-size="24" font-weight="700" text-anchor="start">Выпуск приложения</text>
+<rect x="30" y="385" width="1740" height="270" rx="12" fill="#ecf7f2" stroke="none" stroke-width="1.5"/>
+<text x="54" y="424" fill="#087660" font-size="24" font-weight="700" text-anchor="start">Инфраструктура и доступ</text>
+<rect x="30" y="680" width="1740" height="270" rx="12" fill="#fff6e8" stroke="none" stroke-width="1.5"/>
+<text x="54" y="719" fill="#955818" font-size="24" font-weight="700" text-anchor="start">Наблюдаемость и восстановление</text>
+<g id="operations-55-153">
+<rect x="55" y="153" width="338" height="126" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="56" y="156" width="5" height="120" rx="2" fill="#235c9a" stroke="none" stroke-width="1.5"/>
+<text x="73" y="182" fill="#235c9a" font-size="20" font-weight="700" text-anchor="start">GitLab</text>
+<text x="73" y="208" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Коммит и merge request</text>
+<text x="73" y="230" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Проверка изменений</text>
+<text x="73" y="252" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Защищённая ветка main</text>
+</g>
+<g id="operations-505-153">
+<rect x="505" y="153" width="338" height="126" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="506" y="156" width="5" height="120" rx="2" fill="#235c9a" stroke="none" stroke-width="1.5"/>
+<text x="523" y="182" fill="#235c9a" font-size="20" font-weight="700" text-anchor="start">GitLab Runner в VPC</text>
+<text x="523" y="208" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Тесты и сборка OCI</text>
+<text x="523" y="230" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Проверка уязвимостей</text>
+<text x="523" y="252" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Образ ВМ · Packer и Ansible</text>
+</g>
+<g id="operations-955-153">
+<rect x="955" y="153" width="338" height="126" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="956" y="156" width="5" height="120" rx="2" fill="#235c9a" stroke="none" stroke-width="1.5"/>
+<text x="973" y="182" fill="#235c9a" font-size="20" font-weight="700" text-anchor="start">Yandex Container Registry</text>
+<text x="973" y="208" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Образ с тегом коммита</text>
+<text x="973" y="230" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Версия для выпуска фиксируется</text>
+<text x="973" y="252" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">по digest</text>
+</g>
+<g id="operations-1405-153">
+<rect x="1405" y="153" width="338" height="126" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="1406" y="156" width="5" height="120" rx="2" fill="#235c9a" stroke="none" stroke-width="1.5"/>
+<text x="1423" y="182" fill="#235c9a" font-size="20" font-weight="700" text-anchor="start">Managed Kubernetes</text>
+<text x="1423" y="208" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Узлы скачивают образ по digest</text>
+<text x="1423" y="230" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">RollingUpdate · probes · PDB</text>
+<text x="1423" y="252" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Откат через Helm rollback</text>
+</g>
+<path d="M393 221 h112" fill="none" stroke="#235c9a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a235c9a)"/>
+<text x="449" y="209" fill="#235c9a" font-size="15" font-weight="600" text-anchor="middle">CI · HTTPS</text>
+<path d="M843 221 h112" fill="none" stroke="#235c9a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a235c9a)"/>
+<text x="899" y="209" fill="#235c9a" font-size="15" font-weight="600" text-anchor="middle">OCI push</text>
+<path d="M1293 221 h112" fill="none" stroke="#235c9a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a235c9a)"/>
+<text x="1349" y="209" fill="#235c9a" font-size="15" font-weight="600" text-anchor="middle">OCI pull</text>
+<path d="M674 279 V318 H1574 V279" fill="none" stroke="#235c9a" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a235c9a)"/>
+<text x="1125" y="310" fill="#235c9a" font-size="15" font-weight="600" text-anchor="middle">Helm через Kubernetes API · staging → smoke-тест → production</text>
+<g id="operations-55-448">
+<rect x="55" y="448" width="338" height="126" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="56" y="451" width="5" height="120" rx="2" fill="#087660" stroke="none" stroke-width="1.5"/>
+<text x="73" y="477" fill="#087660" font-size="20" font-weight="700" text-anchor="start">Terraform в GitLab CI</text>
+<text x="73" y="503" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Проверка плана и одобрение</text>
+<text x="73" y="525" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Отдельный каталог и state</text>
+<text x="73" y="547" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">для каждого окружения</text>
+</g>
+<g id="operations-505-448">
+<rect x="505" y="448" width="338" height="126" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="506" y="451" width="5" height="120" rx="2" fill="#087660" stroke="none" stroke-width="1.5"/>
+<text x="523" y="477" fill="#087660" font-size="20" font-weight="700" text-anchor="start">Ресурсы Yandex Cloud</text>
+<text x="523" y="503" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">VPC, DNS, группы безопасности</text>
+<text x="523" y="525" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Kubernetes, Kafka и базы данных</text>
+<text x="523" y="547" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Gwin настраивает ALB по Ingress</text>
+</g>
+<g id="operations-955-448">
+<rect x="955" y="448" width="338" height="126" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="956" y="451" width="5" height="120" rx="2" fill="#087660" stroke="none" stroke-width="1.5"/>
+<text x="973" y="477" fill="#087660" font-size="20" font-weight="700" text-anchor="start">Yandex Lockbox</text>
+<text x="973" y="503" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Пароли БД и ключи интеграций</text>
+<text x="973" y="525" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">IAM разрешает чтение</text>
+<text x="973" y="547" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">нужных секретов оператору</text>
+</g>
+<g id="operations-1405-448">
+<rect x="1405" y="448" width="338" height="126" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="1406" y="451" width="5" height="120" rx="2" fill="#087660" stroke="none" stroke-width="1.5"/>
+<text x="1423" y="477" fill="#087660" font-size="20" font-weight="700" text-anchor="start">Managed Kubernetes</text>
+<text x="1423" y="503" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">External Secrets Operator</text>
+<text x="1423" y="525" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">обновляет Kubernetes Secrets</text>
+<text x="1423" y="547" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Доступ приложений через RBAC</text>
+</g>
+<path d="M393 510 h112" fill="none" stroke="#087660" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a087660)"/>
+<text x="449" y="498" fill="#087660" font-size="15" font-weight="600" text-anchor="middle">YC API</text>
+<path d="M1293 510 h112" fill="none" stroke="#087660" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a087660)"/>
+<text x="1349" y="498" fill="#087660" font-size="15" font-weight="600" text-anchor="middle">HTTPS</text>
+<text x="55" y="619" fill="#087660" font-size="17" font-weight="400" text-anchor="start">Terraform хранит state в закрытом бакете Object Storage с версионированием и шифрованием KMS.</text>
+<g id="operations-55-745">
+<rect x="55" y="745" width="338" height="126" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="56" y="748" width="5" height="120" rx="2" fill="#955818" stroke="none" stroke-width="1.5"/>
+<text x="73" y="774" fill="#955818" font-size="20" font-weight="700" text-anchor="start">Приложения и облачные БД</text>
+<text x="73" y="800" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Prometheus Agent · Remote Write</text>
+<text x="73" y="822" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Логи JSON · трассы OTLP</text>
+<text x="73" y="844" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Метрики управляемых сервисов</text>
+</g>
+<g id="operations-505-745">
+<rect x="505" y="745" width="338" height="126" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="506" y="748" width="5" height="120" rx="2" fill="#955818" stroke="none" stroke-width="1.5"/>
+<text x="523" y="774" fill="#955818" font-size="20" font-weight="700" text-anchor="start">Сбор и анализ</text>
+<text x="523" y="800" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Managed Prometheus · Monitoring</text>
+<text x="523" y="822" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Cloud Logging · Monium Traces</text>
+<text x="523" y="844" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Связь запросов по trace_id</text>
+</g>
+<g id="operations-955-745">
+<rect x="955" y="745" width="338" height="126" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="956" y="748" width="5" height="120" rx="2" fill="#955818" stroke="none" stroke-width="1.5"/>
+<text x="973" y="774" fill="#955818" font-size="20" font-weight="700" text-anchor="start">Дежурный инженер</text>
+<text x="973" y="800" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Ошибки API, p95, отставание Kafka</text>
+<text x="973" y="822" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Задержка телеметрии</text>
+<text x="973" y="844" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Состояние реплик и дисков</text>
+</g>
+<g id="operations-1405-745">
+<rect x="1405" y="745" width="338" height="126" rx="12" fill="white" stroke="#b9cbd6" stroke-width="1.5"/>
+<rect x="1406" y="748" width="5" height="120" rx="2" fill="#955818" stroke="none" stroke-width="1.5"/>
+<text x="1423" y="774" fill="#955818" font-size="20" font-weight="700" text-anchor="start">Управляемые копии БД</text>
+<text x="1423" y="800" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">PostgreSQL · PITR по журналу WAL</text>
+<text x="1423" y="822" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">ClickHouse · копии всех шардов</text>
+<text x="1423" y="844" fill="#142e45" font-size="16" font-weight="400" text-anchor="start">Проверка восстановления раз в месяц</text>
+</g>
+<path d="M393 808 h112" fill="none" stroke="#955818" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a955818)"/>
+<text x="449" y="796" fill="#955818" font-size="15" font-weight="600" text-anchor="middle">HTTPS</text>
+<path d="M843 808 h112" fill="none" stroke="#955818" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a955818)"/>
+<text x="899" y="796" fill="#955818" font-size="15" font-weight="600" text-anchor="middle">Алерты</text>
+<text x="55" y="918" fill="#955818" font-size="17" font-weight="400" text-anchor="start">Yandex Audit Trails передаёт события управления облаком в отдельный закрытый бакет Object Storage по HTTPS.</text>
+<text x="40" y="996" fill="#586981" font-size="17" font-weight="400" text-anchor="start">Доступ к production получают сервисные аккаунты выпуска и инфраструктуры в пределах назначенных ролей IAM и Kubernetes RBAC.</text>
+</g></svg>
